@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-width=1.0">
+    <title>【動画つき】オープンローズ（アラン風）マスタークラス - エレガントなシュガークラフトの世界</title>
+    <meta name="description"
+        content="本物のお花のように繊细で美しい「オープンローズ（アラン風）」の作り方を一から学べる特別なレッスン。PINK PEARL WHITEとSILKY PEACHで彩る、ワンランク上のシュガークラフトをあなたに。">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+JP:wght@300;400;500;600&family=Zen+Maru+Gothic:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --primary: #d4a5a5;
+            /* ダスティピンク */
+            --secondary: #e6c8c8;
+            /* 薄いピンク */
+            --accent: #b08d8d;
+            /* 濃いめのくすみピンク */
+            --bg-color: #fcf9f9;
+            /* ほんのりピンクがかった白 */
+            --text-main: #5c4e4e;
+            /* グレーがかったブラウン */
+            --text-light: #8c7e7e;
+            --white: #ffffff;
+            --gold: #d4af37;
+            /* シャンパンゴールド系アクセント */
+
+            --font-serif: 'Noto Serif JP', serif;
+            --font-maru: 'Zen Maru Gothic', sans-serif;
+            --font-eng: 'Cormorant Garamond', serif;
+        }
+
+        /* Base & Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-maru);
+            color: var(--text-main);
+            background-color: var(--bg-color);
+            line-height: 1.8;
+            letter-spacing: 0.05em;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Typography */
+        h1,
+        h2,
+        h3 {
+            font-family: var(--font-serif);
+            font-weight: 500;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .eng-font {
+            font-family: var(--font-eng);
+        }
+
+        /* General Layout */
+        .container {
+            width: 100%;
+            max-width: 600px;
+            /* スマホ・タブレット中心の1カラム設計 */
+            margin: 0 auto;
+            position: relative;
+            background-color: var(--white);
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.03);
+            overflow-x: hidden;
+        }
+
+        section {
+            padding: 60px 20px;
+            position: relative;
+        }
+
+        /* UI Components */
+        .btn-cta {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            max-width: 320px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            color: var(--white);
+            font-size: 16px;
+            font-weight: 500;
+            padding: 18px 24px;
+            border-radius: 50px;
+            box-shadow: 0 8px 20px rgba(212, 165, 165, 0.4);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            margin: 20px auto;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .btn-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 25px rgba(212, 165, 165, 0.5);
+        }
+
+        .btn-cta i {
+            margin-left: 10px;
+            font-size: 12px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 28px;
+            color: var(--primary);
+            margin-bottom: 40px;
+            position: relative;
+            display: inline-block;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 40px;
+            height: 1px;
+            background-color: var(--accent);
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 14px;
+            color: var(--text-light);
+            margin-bottom: 30px;
+            letter-spacing: 0.1em;
+        }
+
+        /* 1. First View (Hero) */
+        .hero {
+            height: 100vh;
+            min-height: 650px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            background:
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.9)),
+                url('https://images.unsplash.com/photo-1542367592-8849eb950fd8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80') center/cover no-repeat;
+            position: relative;
+        }
+
+        .hero-badge {
+            background-color: var(--white);
+            color: var(--accent);
+            font-size: 12px;
+            padding: 6px 16px;
+            border-radius: 20px;
+            border: 1px solid var(--secondary);
+            margin-bottom: 20px;
+            display: inline-block;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .hero h1 {
+            font-size: 32px;
+            line-height: 1.4;
+            color: var(--text-main);
+            margin-bottom: 15px;
+            text-shadow: 0 2px 4px rgba(255, 255, 255, 0.8);
+        }
+
+        .hero h1 span {
+            color: var(--primary);
+            font-size: 38px;
+            display: block;
+            margin: 5px 0;
+        }
+
+        .hero .lead {
+            font-size: 15px;
+            color: var(--text-main);
+            margin-bottom: 30px;
+            background: rgba(255, 255, 255, 0.8);
+            padding: 15px;
+            border-radius: 8px;
+            backdrop-filter: blur(5px);
+        }
+
+        .hero-flower {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--white);
+            box-shadow: 0 10px 25px rgba(212, 165, 165, 0.3);
+            margin-bottom: 20px;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+
+            100% {
+                transform: translateY(0px);
+            }
+        }
+
+        /* 2. PASONA - Problem (共感) */
+        .problem-section {
+            background-color: var(--bg-color);
+            position: relative;
+        }
+
+        .problem-box {
+            background: var(--white);
+            border: 1px solid var(--secondary);
+            border-radius: 12px;
+            padding: 30px 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.02);
+            position: relative;
+        }
+
+        .problem-box::before {
+            content: '“';
+            position: absolute;
+            top: 10px;
+            left: 15px;
+            font-family: var(--font-serif);
+            font-size: 60px;
+            color: var(--secondary);
+            opacity: 0.5;
+            line-height: 1;
+        }
+
+        .problem-list {
+            list-style: none;
+            margin-top: 20px;
+        }
+
+        .problem-list li {
+            margin-bottom: 15px;
+            padding-left: 30px;
+            position: relative;
+            font-size: 15px;
+        }
+
+        .problem-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            top: 2px;
+            color: var(--primary);
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        /* 3. PASONA - Solution (解決策) */
+        .solution-section {
+            background: #fff;
+        }
+
+        .feature-card {
+            background: var(--bg-color);
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 20px;
+            text-align: center;
+            border-top: 3px solid var(--primary);
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            font-size: 30px;
+            color: var(--accent);
+            margin-bottom: 15px;
+        }
+
+        .feature-card h3 {
+            font-size: 18px;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+
+        .feature-card p {
+            font-size: 14px;
+            text-align: left;
+        }
+
+        /* レッスン詳細ハイライト */
+        .lesson-highlight {
+            background: linear-gradient(135deg, #fdfbfb, var(--secondary));
+            padding: 30px 20px;
+            border-radius: 12px;
+            margin-top: 30px;
+        }
+
+        .lesson-highlight h4 {
+            text-align: center;
+            color: var(--accent);
+            font-family: var(--font-serif);
+            margin-bottom: 20px;
+            font-size: 20px;
+        }
+
+        .color-palette {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .color-swatch {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+            border: 2px solid #fff;
+        }
+
+        .c-pink-pearl {
+            background: #fdf2f2;
+        }
+
+        .c-lemon {
+            background: #fdfbd4;
+        }
+
+        .c-peach {
+            background: #fcdbd0;
+        }
+
+        /* 4. Instructor & Voices */
+        .profile-section {
+            background-color: var(--bg-color);
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            border: 3px solid var(--primary);
+            object-fit: cover;
+        }
+
+        /* 5. CTA Footer */
+        .cta-footer {
+            background: url('https://images.unsplash.com/photo-1490750967868-88cb44cb2722?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80') center/cover no-repeat;
+            position: relative;
+            text-align: center;
+            padding: 80px 20px;
+            color: var(--text-main);
+        }
+
+        .cta-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(3px);
+        }
+
+        .cta-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta-content h2 {
+            font-size: 26px;
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+
+        .cta-price {
+            font-family: var(--font-eng);
+            font-size: 32px;
+            color: var(--accent);
+            margin: 20px 0;
+            font-weight: 600;
+        }
+
+        /* Utility */
+        .sm-text {
+            font-size: 12px;
+            color: var(--text-light);
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        /* Animations triggered by scroll (simple implementation) */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .fade-in.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- 1. First View -->
+        <header class="hero">
+            <div class="hero-badge">オンライン動画レッスン</div>
+            <img src="https://images.unsplash.com/photo-1544605178-04ff5804aa1f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                alt="美しいオープンローズ" class="hero-flower">
+
+            <h1>
+                指先から咲き誇る<br>
+                <span>オープンローズ</span>
+                アラン風マスタークラス
+            </h1>
+
+            <div class="lead">
+                PINK PEARL WHITEとSILKY PEACHで彩る、<br>
+                ワンランク上の洗練されたシュガークラフト。
+            </div>
+
+            <a href="#offer" class="btn-cta">
+                レッスン詳細を見る ▶︎
+            </a>
+        </header>
+
+        <!-- 2. Problem (悩み) -->
+        <section class="problem-section fade-in">
+            <div class="section-subtitle">こんなお悩みはありませんか？</div>
+            <h2 class="section-title">理想のお花が作れない…</h2>
+
+            <div class="problem-box">
+                <p>シュガークラフトの基礎は学んだけれど、なんだか自分の作品に納得がいかない…</p>
+                <ul class="problem-list">
+                    <li>お花が平面的で、本物らしい立体感が出ない</li>
+                    <li>複雑な「アラン風」の開き具合のバランスが難しい</li>
+                    <li>花芯から花びらへの色づけ（ダスティング）が不自然になる</li>
+                    <li>もっと上品で、透明感のある繊細な色合いを表現したい</li>
+                </ul>
+            </div>
+            <p class="text-center" style="margin-top: 30px; font-weight: 500;">
+                その悩み、このレッスンで解決します。
+            </p>
+        </section>
+
+        <!-- 3. Solution (解決策・レッスンの特徴) -->
+        <section class="solution-section fade-in">
+            <h2 class="section-title">レッスンの3つの特徴</h2>
+
+            <div class="feature-card">
+                <div class="feature-icon">✨</div>
+                <h3>1. アラン風の絶妙なバランスを徹底解剖</h3>
+                <p>ローズペップ20本×2束を使った花芯の組み立てから、Naomi抜型（③〜⑥）を使った花びらの緻密な構成まで、迷わず作れるようにステップバイステップで解説します。</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🎨</div>
+                <h3>2. 上品で透明感のあるカラーリング</h3>
+                <p>「淡いレモンクリーム色」のペーストをベースに、SILKY PEACHやTWINKLE PINKによるダスティング（色づけ）で、息を呑むほど美しいグラデーションを生み出します。</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🤲</div>
+                <h3>3. 指先とツールの魔法・花びらの加工術</h3>
+                <p>ボールツールを使った「グリグリ処理」による薄さと立体感の出し方、自然なV字カットやカールの付け方など、プロの繊細なテクニックを余すところなくお伝えします。</p>
+            </div>
+
+            <div class="lesson-highlight">
+                <h4>Lesson Colors</h4>
+                <div class="color-palette">
+                    <div class="color-swatch c-pink-pearl" title="PINK PEARL WHITE"></div>
+                    <div class="color-swatch c-lemon" title="淡いレモンクリーム"></div>
+                    <div class="color-swatch c-peach" title="SILKY PEACH"></div>
+                </div>
+                <p class="text-center sm-text" style="color:var(--text-main);">
+                    上品な大人の女性を引き立てる、こだわりのダスティカラーを使用。
+                </p>
+            </div>
+        </section>
+
+        <!-- 4. What you get (得られる未来) -->
+        <section style="background-color: var(--white); padding-top: 20px;" class="fade-in">
+            <img src="https://images.unsplash.com/photo-1542385262-cdf06b2bfbe8?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                alt="作成風景" style="border-radius: 12px; margin-bottom: 20px; box-shadow: 0 10px 20px rgba(0,0,0,0.05);">
+            <h3 class="text-center" style="color: var(--primary); margin-bottom: 15px;">誰かを魅了する作品作りへ</h3>
+            <p style="padding: 0 15px;">
+                この「オープンローズ（アラン風）」をマスターすれば、あなたのシュガークラフト作品は劇的に変わります。<br><br>
+                ご友人にプレゼントして驚かれたり、自分の教室の看板作品として自信を持って教えられるようになります。ワンランク上の技術を手に入れて、あなたらしい洗練された世界を表現しませんか？
+            </p>
+        </section>
+
+        <!-- 5. CTA (クロージング) -->
+        <section id="offer" class="cta-footer fade-in">
+            <div class="cta-overlay"></div>
+            <div class="cta-content">
+                <h2 class="eng-font">Open Rose Masterclass</h2>
+                <p>あなたも、指先から魔法を生み出してみませんか？</p>
+
+                <div class="cta-price">¥8,800 <span style="font-size:16px;">(税込)</span></div>
+                <p class="sm-text">※動画テキスト・レシピ・個別添削1回付き</p>
+
+                <a href="#" class="btn-cta" style="margin-top: 30px;">
+                    レッスンに申し込む
+                </a>
+
+                <a href="#" class="btn-cta"
+                    style="background: var(--white); color: var(--accent); border: 2px solid var(--accent); margin-top: 10px;">
+                    まずは公式LINEで相談する
+                </a>
+            </div>
+        </section>
+
+    </div>
+
+    <script>
+        // シンプルなスクロールフェードインアニメーション
+        document.addEventListener("DOMContentLoaded", function () {
+            const fadeElements = document.querySelectorAll('.fade-in');
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+
+            fadeElements.forEach(el => {
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+
+</html>
